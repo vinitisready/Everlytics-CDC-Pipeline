@@ -1,0 +1,32 @@
+fields:
+  servedImsi:
+    csv_col: "servedImsi"
+    target_col: "servedImsi"
+    type: "string"
+    required: true
+  msisdn:
+    csv_col: "msisdn"
+    target_col: "msisdn"
+    type: "string"
+  start_time:
+    csv_col: "start_time"
+    target_col: "start_time"
+    type: "datetime"
+    format: "%Y-%m-%d %H:%M:%S"
+  end_time:
+    csv_col: "end_time"
+    target_col: "end_time"
+    type: "datetime"
+    format: "%Y-%m-%d %H:%M:%S"
+  duration_seconds:
+    csv_col: "duration"
+    target_col: "duration_seconds"
+    type: "int"
+  apn:
+    csv_col: "apn"
+    target_col: "apn"
+    type: "string"
+  charging_id:
+    csv_col: "charging_id"
+    target_col: "charging_id"
+    type: "string"

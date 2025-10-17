@@ -1,0 +1,5 @@
+accountingRecordType,recordType,servedImsi,imsiUnauthenticatedFlag,servedImeiSv,servedMnnai,pgwAddress,pdpType,dynamicAddressFlag,msTimezone,nodeId,apnSelectionMode,servedMsisdn,ratType,startTime
+1,PGWRecord,404901234567890,,358240051111110,airtel.in,10.0.0.1,IPv4,True,IST,NodeA,Static,919812345678,LTE,2025-10-14 12:30:00
+2,PGWRecord,404901234567891,,358240051111111,airtel.in,10.0.0.2,IPv4,True,IST,NodeB,Static,919812345679,LTE,2025-10-14 12:35:00
+3,PGWRecord,, ,358240051111112,airtel.in,10.0.0.3,IPv4,True,IST,NodeC,Static,919812345680,LTE,2025-10-14 12:40:00
+4,PGWRecord,404901234567892,,358240051111113,airtel.in,10.0.0.4,IPv4,True,IST,NodeD,Static,919812345681,LTE,14-10-2025 13:00:00
